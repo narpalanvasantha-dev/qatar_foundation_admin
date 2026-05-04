@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard - Opportunities</title>
+    <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+    <main class="container">
+        <header class="header-row">
+            <h1>Opportunity Dashboard</h1>
+            <button id="logout-button">Logout</button>
+        </header>
+
+        <section class="panel">
+            <h2>Add / Edit Opportunity</h2>
+            <form id="opportunity-form">
+                <input type="hidden" name="opportunity_id" />
+                <label>Name<input type="text" name="name" required /></label>
+                <label>Duration<input type="text" name="duration" required /></label>
+                <label>Start Date<input type="date" name="start_date" required /></label>
+                <label>Description<textarea name="description" rows="3" required></textarea></label>
+                <label>Skills<input type="text" name="skills" required placeholder="Comma separated" /></label>
+                <label>Category
+                    <select name="category" required>
+                        <option value="">Select category</option>
+                        <option>Engineering</option>
+                        <option>Design</option>
+                        <option>Marketing</option>
+                        <option>Business</option>
+                        <option>Research</option>
+                        <option>Technology</option>
+                        <option>Education</option>
+                        <option>Other</option>
+                    </select>
+                </label>
+                <label>Future Opportunities<input type="text" name="future_opportunities" required /></label>
+                <label>Max Applicants<input type="number" name="max_applicants" min="1" required /></label>
+                <div class="form-actions">
+                    <button type="submit">Save Opportunity</button>
+                    <button type="button" id="clear-form">Clear</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="panel">
+            <h2>Your Opportunities</h2>
+            <div id="opportunity-list"></div>
+        </section>
+
+        <div id="dashboard-message" class="message"></div>
+    </main>
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

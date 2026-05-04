@@ -1,0 +1,109 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+  color: #222;
+}
+
+.container {
+  max-width: 960px;
+  margin: 32px auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+h1, h2 {
+  margin: 0 0 16px;
+}
+
+.form-grid {
+  display: grid;
+  gap: 24px;
+}
+
+label {
+  display: block;
+  margin-bottom: 12px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+input[type="number"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+button {
+  appearance: none;
+  border: none;
+  background: #044d99;
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #033d77;
+}
+
+.button {
+  display: inline-block;
+  text-decoration: none;
+  background: #044d99;
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 8px;
+  margin-right: 12px;
+}
+
+.header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.panel {
+  margin-top: 24px;
+  padding: 18px;
+  background: #f8fbff;
+  border-radius: 12px;
+}
+
+.message {
+  margin-top: 16px;
+  color: #0b4b8e;
+}
+
+.opportunity-card {
+  border: 1px solid #d1d9e6;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 16px;
+  background: #fff;
+}
+
+.opportunity-card h3 {
+  margin-top: 0;
+}
+
+.opportunity-card .actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
